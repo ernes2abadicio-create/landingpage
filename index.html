@@ -1,0 +1,109 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head> <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>Valentine's Day Landing Page</title> 
+        <style> 
+        body { 
+            margin: 0; 
+            font-family: "Poppins", sans-serif; 
+            background: linear-gradient(135deg, #ff9a9e, #fecfef); 
+            color: #4a1c1c; 
+        }
+
+        header { 
+            text-align: center; 
+            padding: 80px 20px; 
+        }
+
+        h1 { 
+            font-size: 3rem; 
+            margin-bottom: 10px; 
+        }
+
+        p.subtitle { 
+            font-size: 1.2rem; opacity: 0.9; 
+        }
+
+        .cta-section { 
+            text-align: center; 
+            margin-top: 40px; 
+        } 
+
+        .cta-btn { 
+            background: #ff4d6d; 
+            color: white; 
+            padding: 15px 35px; 
+            border-radius: 30px; 
+            font-size: 1.1rem; 
+            border: none; 
+            cursor: pointer; 
+            transition: 0.3s; 
+        } .cta-btn:hover { 
+            background: #d6336c; 
+        }
+
+        .hearts { 
+            position: fixed; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%; 
+            pointer-events: none; 
+            overflow: hidden; 
+        } 
+
+        .heart { 
+            position: absolute; 
+            width: 20px; 
+            height: 20px; 
+            background: #ff4d6d; 
+            transform: rotate(45deg); 
+            animation: float 6s infinite ease-in-out;
+        } 
+
+        .heart:before, .heart:after { 
+            content: ""; 
+            position: absolute; 
+            width: 20px; 
+            height: 20px; 
+            background: #ff4d6d; 
+            border-radius: 50%; 
+        } 
+        
+        .heart:before { 
+            top: -10px; 
+            left: 0; 
+        } 
+        
+        .heart:after { 
+            left: -10px; 
+            top: 0; 
+        } 
+        
+        @keyframes float { 
+            0% { transform: translateY(0) rotate(45deg); opacity: 1; } 
+            100% { transform: translateY(-800px) rotate(45deg); opacity: 0; } 
+        } 
+        </style> 
+        </head> 
+        <body> 
+            <div class="hearts"> 
+                <!-- Random floating hearts --> 
+                 <script> 
+                 for (let i = 0; i < 20; i++) { 
+                    let heart = document.createElement("div"); heart.classList.add("heart"); 
+                    heart.style.left = Math.random() * 100 + "vw"; 
+                    heart.style.animationDuration = (Math.random() * 3 + 4) + "s"; 
+                    heart.style.opacity = Math.random(); document.querySelector(".hearts").appendChild(heart); 
+                } 
+                </script> 
+                </div> 
+                <header> 
+                    <h1>Hi, Angel Dale</h1> 
+                    <p class="subtitle">Would you be my valentine?</p> 
+                </header> 
+                <div class="cta-section"> 
+                    <button class="cta-btn">Would you be my valentine?</button> 
+                </div> 
+            </body>
